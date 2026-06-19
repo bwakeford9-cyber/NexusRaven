@@ -12,7 +12,7 @@ authors = [
 ]
 dependencies = [
     "datasets",
-    "langchain==0.0.294",
+    "langchain==1.3.9",
     "text-generation",
 ]
 
